@@ -211,6 +211,16 @@
     "use_history": true
   },
   {
+    "name": "linear",
+    "title": "Focus Linear",
+    "icon": "📋",
+    "url_patterns": [
+      "https://linear.app/"
+    ],
+    "default_url": "https://linear.app/",
+    "use_history": false
+  },
+  {
     "name": "borsdata",
     "title": "Börsdata Focus",
     "icon": "📈",
